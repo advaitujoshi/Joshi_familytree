@@ -1,0 +1,292 @@
+{
+  "root": {
+    "name_english": "Ganesh Joshi Agnihotri",
+    "children": [
+      {
+        "name_english": "Vishwanath",
+        "children": [
+          {
+            "name_english": "Chintaman",
+            "children": [
+              {
+                "name_english": "Gunanya"
+              }
+            ]
+          },
+          {
+            "name_english": "Sadashiv"
+          }
+        ]
+      },
+      {
+        "name_english": "Narayan Dixit",
+        "children": [
+          {
+            "name_english": "Gangadhar",
+            "children": [
+              {
+                "name_english": "Balojipant"
+              },
+              {
+                "name_english": "Moreshwar"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name_english": "Bal",
+        "children": [
+          {
+            "name_english": "Appa",
+            "children": [
+              {
+                "name_english": "Bal",
+                "children": [
+                  {
+                    "name_english": "Keshav",
+                    "children": [
+                      {
+                        "name_english": "Vishnu"
+                      }
+                    ]
+                  },
+                  {
+                    "name_english": "Ganesh",
+                    "children": [
+                      {
+                        "name_english": "Divakar"
+                      },
+                      {
+                        "name_english": "Mahadev",
+                        "children": [
+                          {
+                            "name_english": "Rameshwar",
+                            "children": [
+                              {
+                                "name_english": "Damodar",
+                                "children": [
+                                  {
+                                    "name_english": "Mahadev",
+                                    "spouse": "Shailaja",
+                                    "children": [
+                                      {
+                                        "name_english": "Hemangi"
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "name_english": "Divakar",
+                                    "spouse": "Madhura",
+                                    "children": [
+                                      {
+                                        "name_english": "Manohar"
+                                      },
+                                      {
+                                        "name_english": "Mukta"
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "name_english": "K. Indu",
+                                    "children": [
+                                      {
+                                        "name_english": "Mahesh"
+                                      },
+                                      {
+                                        "name_english": "Manisha"
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "name_english": "Sindhu",
+                                    "children": [
+                                      {
+                                        "name_english": "Sagar"
+                                      },
+                                      {
+                                        "name_english": "Amit"
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "name_english": "Sunanda",
+                                    "children": [
+                                      {
+                                        "name_english": "Pallavi"
+                                      },
+                                      {
+                                        "name_english": "Purva"
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "name_english": "Godavari"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name_english": "Narayan"
+                  },
+                  {
+                    "name_english": "Janardan"
+                  },
+                  {
+                    "name_english": "Appa"
+                  },
+                  {
+                    "name_english": "Ram Joshi",
+                    "children": [
+                      {
+                        "name_english": "Vaman",
+                        "children": [
+                          {
+                            "name_english": "Laxman",
+                            "children": [
+                              {
+                                "name_english": "5 Daughters"
+                              },
+                              {
+                                "name_english": "Bhupal"
+                              },
+                              {
+                                "name_english": "Anand"
+                              },
+                              {
+                                "name_english": "Dinesh",
+                                "children": [
+                                  {
+                                    "name_english": "Sharada"
+                                  },
+                                  {
+                                    "name_english": "Shakuntala"
+                                  },
+                                  {
+                                    "name_english": "Manda"
+                                  },
+                                  {
+                                    "name_english": "Leela"
+                                  },
+                                  {
+                                    "name_english": "Usha"
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "name_english": "Shripad"
+                          },
+                          {
+                            "name_english": "4 Daughters"
+                          }
+                        ]
+                      },
+                      {
+                        "name_english": "Maheshwar",
+                        "children": [
+                          {
+                            "name_english": "Chandrika",
+                            "children": [
+                              {
+                                "name_english": "Ramchandra"
+                              },
+                              {
+                                "name_english": "Bhalchandra"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name_english": "Laxman",
+            "children": [
+              {
+                "name_english": "Vishwanath",
+                "children": [
+                  {
+                    "name_english": "Krishna"
+                  },
+                  {
+                    "name_english": "Janardan"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name_english": "Krishna",
+        "children": [
+          {
+            "name_english": "Shridhar",
+            "children": [
+              {
+                "name_english": "Vinayak",
+                "children": [
+                  {
+                    "name_english": "Chintaman"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name_english": "Janardan"
+      }
+    ]
+  },
+  "bottom_generation": [
+    {
+      "name_english": "K. Vamdev",
+      "spouse": "Aparna",
+      "children": [
+        "Unmesh",
+        "Atul"
+      ]
+    },
+    {
+      "name_english": "K. Balwant",
+      "spouse": "Sushma"
+    },
+    {
+      "name_english": "Aniruddha",
+      "spouse": "Anaya",
+      "children": [
+        "Ketan",
+        "Ketaki"
+      ]
+    },
+    {
+      "name_english": "Shravani",
+      "spouse": "K. Mukund",
+      "children": [
+        "Prajakta",
+        "Mukul",
+        "Bhushan"
+      ]
+    },
+    {
+      "name_english": "Sarvamangala",
+      "spouse": "Pradeep",
+      "children": [
+        "Ashish"
+      ]
+    }
+  ]
+}
